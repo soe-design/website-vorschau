@@ -1,2 +1,4 @@
+# Testfassung: Seiten tragen noindex und verweisen per canonical auf https://soe.design.
+# Lesen erlaubt, damit Suchmaschinen das noindex sehen und die Vorschau aus dem Index nehmen.
 User-agent: *
-Disallow: /
+Allow: /
